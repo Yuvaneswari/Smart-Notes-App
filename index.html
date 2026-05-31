@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Notes App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div  class = "container">
+        <H1>Smart Notes App</H1>
+<div class="main">
+
+    <div class="topbar">
+        <h2>Save Notes</h2>
+        <h5>Capture your thoughts instantly</h5>
+
+        <textarea id="noteInput" placeholder="Enter your note here"></textarea>
+         <div class="buttons">
+            <button id="saveBtn">Save</button>
+            <button id="copyBtn">Copy</button>
+        <button id="speakBtn">Speak</button>
+        <button id="clearBtn">Clear</button>
+
+    </div>
+
+    <h3>Saved Notes</h3>
+    <div id="notesList"></div>
+     <div id="editor" contenteditable="true" class="editor"></div>
+
+
+</div>
+
+<script src="script.js"></script>
+         </div>
+
+      </div>
+    
+</body>
+</html>
